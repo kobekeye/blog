@@ -1,0 +1,26 @@
+body {
+  background-color: #F5F3EB;
+  font-family: 'Noto Sans TC', 'Adwaita Sans';
+  text-autospace: normal;
+  letter-spacing: 0.02em;
+  font-size: 17px;
+}
+h1, h2{
+  font-family: var(--font-ebgaramond), 'Noto Serif CJK HK';
+}
+a {
+  color: #244E78;
+}
+a:hover {
+  color: #A04432;
+}
+nav a.active {
+  color: #A04432;
+}
+nav a{
+  text-decoration: none;
+}
+main {
+  max-width: 60ch;
+  margin-inline: auto;
+}

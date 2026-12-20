@@ -1,0 +1,19 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+const { frontmatter } = Astro.props;
+---
+
+<BaseLayout pageTitle={frontmatter.title}>
+  <article class="md">
+    <slot />
+  </article>
+</BaseLayout>
+
+<style>
+  .md{
+    line-height: 1.75;
+    letter-spacing: 0.02em;
+    text-autospace: normal;
+    font-family: var(--font-opensans), 'Noto Sans TC';
+  }
+</style>

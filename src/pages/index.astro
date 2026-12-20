@@ -1,16 +1,13 @@
 ---
+import '../styles/global.css'
+import BaseLayout from '../layouts/BaseLayout.astro';
+const pageTitle = "Home";
 ---
-
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout pageTitle={pageTitle}>
+  <h2>Hi, I'm Ting-Chi</h2>
+  我是朱庭其，
+  <h2>Recent Post</h2>
+  <article>
+	These are my recent posts... 123
+  </article>
+</BaseLayout>

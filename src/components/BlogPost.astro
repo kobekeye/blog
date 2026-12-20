@@ -1,0 +1,10 @@
+---
+const { url, title } = Astro.props
+---
+<div class="bloglist"><a href={url}>{title}</a></div>
+
+<style>
+  .bloglist{
+    line-height: 1.75;
+  }
+</style>

@@ -1,0 +1,12 @@
+---
+import '../styles/global.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import * as aboutThisBlog from './content/_about-this-blog.md';
+import * as aboutMe from './content/_about-me.md';
+const pageTitle = "About";
+---
+
+<BaseLayout pageTitle={pageTitle}>
+  <aboutThisBlog.Content /> 
+  <aboutMe.Content />
+</BaseLayout>
